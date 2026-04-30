@@ -13,7 +13,7 @@ type Product = {
   category: string;
   image: string;
   specs: string[];
-  features: string[];
+  features?: string[];
   description?: string;
 };
 
@@ -115,7 +115,7 @@ export default function ProductModal({ product, onClose }: ProductModalProps) {
               <div className="mb-8">
                 <p className="text-xs uppercase mb-2">Features</p>
                 <ul className="space-y-2">
-                  {product.features.map((feat) => (
+                  {product.features?.map((feat) => (
                     <li key={feat} className="flex gap-2 text-sm">
                       <Check size={14} />
                       {feat}
