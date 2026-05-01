@@ -52,7 +52,7 @@ const PRODUCTS_DROPDOWN = [
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
-  { href: "/services", label: "Services" },
+  { href: "/blog", label: "Blog" }, // ✅ changed
   { href: "/contact", label: "Contact" },
 ];
 
@@ -166,7 +166,7 @@ export default function Header() {
               </div>
             </div>
 
-            {/* Services + Contact */}
+            {/* Blog + Contact */}
             {navLinks.slice(2).map(({ href, label }) => (
               <Link
                 key={href}
@@ -280,7 +280,7 @@ export default function Header() {
             </div>
           </div>
 
-          {/* Services + Contact */}
+          {/* Blog + Contact */}
           {navLinks.slice(2).map(({ href, label }) => (
             <Link
               key={href}
